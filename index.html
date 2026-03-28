@@ -7,6 +7,7 @@
     <link rel="shortcut icon" href="./Images/logo.svg" type="image/x-icon">
     <link rel="stylesheet" href="./Style/style.css">
     <link rel="stylesheet" href="./Style/media.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <title>VueCinema</title>
 </head>
 
@@ -19,22 +20,26 @@
         <div class="nav">
             <div class="container">
                 <div class="nav__box">
-                    <div class="nav__img">
+                    <div class="nav__img" data-aos="fade-down" data-aos-duration="1000">
                         <img src="./Images/NavLogo.png" alt="">
                         <span>CINEMAS</span>
                     </div>
                     <label for="check" class="menu">
-                        <img src="./Images/menu.png"  alt="">
+                        <img src="./Images/menu.png" alt="">
                     </label>
                     <input type="checkbox" id="check">
                     <ul class="nav__list">
-                        <label for="check" class="close" >
+                        <label for="check" class="close">
                             <img src="./Images/close.png" alt="">
                         </label>
-                        <li><a href="#!" class="nav__link"><span>Films</span></a></li>
-                        <li><a href="#!" class="nav__link"><span>Serials</span></a></li>
-                        <li><a href="#!" class="nav__link"><span>Cartoons</span></a></li>
-                        <li><a href="#!" class="nav__link"><span>Collections</span></a></li>
+                        <li><a href="#!" class="nav__link" data-aos="fade-up-left"
+                                data-aos-duration="1000"><span>Films</span></a></li>
+                        <li><a href="#!" class="nav__link" data-aos="fade-up-left"
+                                data-aos-duration="1000"><span>Serials</span></a></li>
+                        <li><a href="#!" class="nav__link" data-aos="fade-up-left"
+                                data-aos-duration="1000"><span>Cartoons</span></a></li>
+                        <li><a href="#!" class="nav__link" data-aos="fade-up-left"
+                                data-aos-duration="1000"><span>Collections</span></a></li>
                     </ul>
                 </div>
             </div>
@@ -42,7 +47,7 @@
         <div class="intro">
             <div class="shadow">
                 <div class="container">
-                    <div class="intro__box">
+                    <div class="intro__box" data-aos="zoom-out-right" data-aos-duration="1000">
                         <div class="intro__card">
                             <h1 class="intro__title">Kong: Skull Island</h1>
                             <p class="intro__text">The film takes the viewer to the 70s of the last century. The
@@ -62,9 +67,9 @@
     <main class="main">
         <section class="film">
             <div class="container">
-                <h1 class="title">films</h1>
+                <h1 class="title" data-aos="flip-left" data-aos-duration="1000">films</h1>
                 <div class="film__box">
-                    <div class="film__card">
+                    <div class="film__card" data-aos="flip-up" data-aos-duration="1000">
                         <img src="./Images/play.svg" alt="" class="film__card__img">
                         <p class="film__card__time">2:14:33</p>
                         <h1 class="film__card__title">Black Panther</h1>
@@ -72,7 +77,7 @@
                             territory of wild Africa, but this is not so. Here, in the bowels of the desert lands,
                             there are hidden deposits of a unique metal capable of absorbing...</p>
                     </div>
-                    <div class="film__card">
+                    <div class="film__card" data-aos="flip-up" data-aos-duration="1000">
                         <img src="./Images/play.svg" alt="" class="film__card__img">
                         <p class="film__card__time">2:14:33</p>
                         <h1 class="film__card__title">The Dark Knight</h1>
@@ -80,7 +85,7 @@
                             Lieutenant Jim Gordon and Attorney Harvey Dent, he intends to clear the streets of crime
                             that is poisoning the city. The cooperation is effective, but soon they...</p>
                     </div>
-                    <div class="film__card">
+                    <div class="film__card" data-aos="flip-up" data-aos-duration="1000">
                         <img src="./Images/play.svg" alt="" class="film__card__img">
                         <p class="film__card__time">2:14:33</p>
                         <h1 class="film__card__title">BThe Gentlemen</h1>
@@ -88,7 +93,7 @@
                             drugs, and now he came up with a scheme of illegal enrichment using the estates of an
                             impoverished English aristocracy and made a very good fortune on ...</p>
                     </div>
-                    <div class="film__card">
+                    <div class="film__card" data-aos="flip-up" data-aos-duration="1000">
                         <img src="./Images/play.svg" alt="" class="film__card__img">
                         <p class="film__card__time">2:14:33</p>
                         <h1 class="film__card__title">The Lord of the...</h1>
@@ -101,20 +106,23 @@
         </section>
         <section class="widow">
             <div class="container">
-                <img src="./Images/widow_title.png" alt="" class="widow__title">
-                <p class="widow__text">After the events at the Leipzig-Halle airport, Natasha was overtaken by the
+                <img src="./Images/widow_title.png" alt="" class="widow__title" data-aos="zoom-in"
+                    data-aos-duration="1000">
+                <p class="widow__text" data-aos="zoom-in-up" data-aos-duration="1000">After the events at the
+                    Leipzig-Halle airport, Natasha was overtaken by the
                     mistakes of the past. The Red Room again made itself felt - a program to create Widows -
                     professional killers and spies - just like her. Natasha decides once and for all to deal with people
                     whose efforts she herself became a Widow.</p>
-                <button class="intro__button widow__btn">Watch now</button>
+                <button class="intro__button widow__btn" data-aos="zoom-in-down" data-aos-duration="1000">Watch
+                    now</button>
             </div>
             <video autoplay muted src="./videos/widow.mp4" class="widow__video"></video>
         </section>
         <section class="collect">
             <div class="container">
-                <h2 class="title">Collections</h2>
+                <h2 class="title" data-aos="flip-left" data-aos-duration="1000">Collections</h2>
                 <div class="collect__box">
-                    <div class="collect__card">
+                    <div class="collect__card" data-aos="zoom-in-right" data-aos-duration="1000">
                         <img src="./Images/line.png" alt="" class="collect__left">
                         <img src="./Images/1.png" alt="" class="collect__img">
                         <img src="./Images/line.png" alt="" class="collect__right">
@@ -123,7 +131,7 @@
                         </a>
                         <h3 class="collect__title">All Marvel Films</h3>
                     </div>
-                    <div class="collect__card">
+                    <div class="collect__card" data-aos="zoom-out" data-aos-duration="1000">
                         <img src="./Images/line.png" alt="" class="collect__left">
                         <img src="./Images/2.png" alt="" class="collect__img">
                         <img src="./Images/line.png" alt="" class="collect__right">
@@ -132,7 +140,7 @@
                         </a>
                         <h3 class="collect__title">Fast and the Furious</h3>
                     </div>
-                    <div class="collect__card">
+                    <div class="collect__card" data-aos="zoom-in-left" data-aos-duration="1000">
                         <img src="./Images/line.png" alt="" class="collect__left">
                         <img src="./Images/3.png" alt="" class="collect__img">
                         <img src="./Images/line.png" alt="" class="collect__right">
@@ -146,9 +154,10 @@
         </section>
         <section class="series">
             <div class="container">
-                <div class="title">Series</div>
+                <div class="title" data-aos="flip-left" data-aos-duration="1000">Series</div>
                 <div class="series__box">
-                    <div class="series__card">
+                    <div class="series__card" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                        data-aos-duration="1000">
                         <h2 class="series__title">Game of Thrones</h2>
                         <p class="series__text">The time of prosperity is drawing to a close, and the summer, which
                             lasted almost a decade, is dying away. Around the center of power of the Seven Kingdoms, the
@@ -159,23 +168,28 @@
                         <button class="intro__button series__btn">Watch now</button>
                     </div>
                     <div class="series__grid">
-                        <div class="item">
+                        <div class="item" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="1000">
                             <img src="./Images/play.svg" alt="" class="item__play">
                             <h2 class="item__title">Wanda Vision</h2>
                         </div>
-                        <div class="item">
+                        <div class="item" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="1000">
                             <img src="./Images/play.svg" alt="" class="item__play">
                             <h2 class="item__title">The Flash</h2>
                         </div>
-                        <div class="item">
+                        <div class="item" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="1000">
                             <img src="./Images/play.svg" alt="" class="item__play">
                             <h2 class="item__title">The Great</h2>
                         </div>
-                        <div class="item">
+                        <div class="item" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="1000">
                             <img src="./Images/play.svg" alt="" class="item__play">
                             <h2 class="item__title">GOTHAM</h2>
                         </div>
-                        <div class="item">
+                        <div class="item" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="1000"    >
                             <img src="./Images/play.svg" alt="" class="item__play">
                             <h2 class="item__title">The witcher</h2>
                         </div>
@@ -195,6 +209,12 @@
             </div>
         </div>
     </footer>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
 </body>
 
 </html>
